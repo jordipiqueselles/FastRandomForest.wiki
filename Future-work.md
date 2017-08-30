@@ -1,5 +1,3 @@
-## Future work
-
 * Ability to support numerical class (regression tree)
 
 * Change the one vs all split used for categorical attributes to a "nomal" split, the one that have many sons as 
