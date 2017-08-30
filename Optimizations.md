@@ -2,6 +2,13 @@
 
 * **Preselection of features for each tree**
 
+* **Avoiding the copy of the rows in DataCache.sortedIndices[][] that belong to categorical attributes**
+
+    We don't need to have each categorical attribute sorted by its value in order to evaluate an eventual split.
+    Now, we look at any row in sortedIndices[][] that is not null to know which instances belong to this node and
+    then we build a matrix with "nRows" = "number different values of the attribute" and "nColumns" = "number of classes"
+    and we fill it using the instances of the node.
+
 * **Change from entropy to gini**
 
     In this new version, the function used to evaluate a split is the gini impurity. In older versions, as in the
