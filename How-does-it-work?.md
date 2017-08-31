@@ -11,7 +11,27 @@ fastRandomForest.buildClassifier();
 ```
 The valid options are:
 
-bla, bla, bla...
+* **-I** -> number of trees in the forest.
+
+* **-K** -> number of features to consider in a node.
+
+* **-numFeatTree** -> number of features to consider in a tree.
+
+* **-S** -> seed for random number generator.
+
+* **-depth** -> maximum depth in a tree, 0 unlimited.
+
+* **-threads** -> number of simultaneous threads to use (default = 0, autodetect number of cores).
+
+* **-import** -> compute RF feature importance.
+
+* **-importNew** -> compute RF feature importance using the new method.
+
+* **-interactions** -> compute feature interactions.
+
+* **-interactionsNew** -> compute feature interactions using the new method.
+
+* **-D** -> debug mode
 
 When you call buildclassifier(), the values m_Kvalue (the number of features considered in each node) and m_FeatTree (the number of features considered for each tree) are set to the value passed using setOptions() or the default value if it isn't specified in setOptions(). The default value is `m_Kvalue = (int) log2(n_features) + 5` and `m_FeatTree = (int) sqrt(n_features*2) + 60`. These default values were found using the artificial datasets. We tried to maintain the accuracy and improving the speedup as much as possible for all of the different combinations of number of instances and number of features.
 
@@ -31,7 +51,22 @@ After the construction of the tree it calculates the feature importance and the 
 
 # DataCache
 
-This class helps us to access the data from the dataset in a more efficient way. 
+This class helps us to access the data from the dataset in a more efficient way. Is the object that will have each tree to access the dataset.
+
+The values of the attributes of all the instances are stored in the `float[][] vals` matrix. It is indexed first by attribute and then by instance. That means that the number of rows is equal to `numAttributes` and the number of columns is equal to `numInstances`. This matrix is built once in the `DataCache(Instances instances)` constructor from an Instances object containing the dataset and then each new instance from DataCache has a shallow copy of `vals`.
+
+Another very important matrix in DataCache is the `int[][] sortedIndices`. It has many rows as number of attributes and many columns as number of instances. Each row contains all the instances sorted accordingly to the attribute that this row represents. That helps a lot in splits with numerical attributes, because the instances are already sorted. Each DataCache object has its own deep copy of `sortedIndices`, because it will be modified for the tree in its construction.
+
+* 'int[] selectedAttributes` Contains the indices of the attributes used for the tree.
+
+* `int[] attInSortedIndices` Contains the indices of the attributes that are represented in `sortedIndices`.
+
+It also have some auxiliary arrays that are used multiple times by the tree. This helps to avoid the overhead in the creation and destruction of these arrays if they were created each time they are needed and then immediately destructed.
+These arrays are:
+
+* `int[] whatGoesWhere` Each position represents an instance and the value in a position the branch where this instance will go. It is used in the `FastRandomTree.splitDataNew()` method.
+
+* `double[][] levelsClasses` Each row represents a value of a categorical attribute and a position of this row represents in which class an instance belongs. It is used in `FastRandomTree.distributionSequentialAtt()` method, for categorical attributes.
 
 # FastRandomTree
 
