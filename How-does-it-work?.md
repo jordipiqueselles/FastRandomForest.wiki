@@ -25,3 +25,10 @@ Then an object of the class FastRFBagging is created. It will be the one that wi
 
 # FastRFBagging
 
+This is the class that actually creates the forest. It first process the dataset and converts it from an Instances object to a DataCache object, because the trees will read the data from a DataCache object. Inside the buildClassifier() method, an array of FastRandomTree is created and added to a threadPool. This allows us to execute the construction of the trees in parallel. When the trees are already built, it takes for each tree, an array of booleans that indicates the inBag instances. Then the OOB error is calculated, also in parallel.
+
+After the construction of the tree it calculates the feature importance and the feature interactions if it was specified in the options.
+
+# DataCache
+
+# FastRandomTree
