@@ -57,9 +57,15 @@ The values of the attributes of all the instances are stored in the `float[][] v
 
 Another very important matrix in DataCache is the `int[][] sortedIndices`. It has many rows as number of attributes and many columns as number of instances. Each row contains all the instances sorted accordingly to the attribute that this row represents. That helps a lot in splits with numerical attributes, because the instances are already sorted. Each DataCache object has its own deep copy of `sortedIndices`, because it will be modified for the tree in its construction.
 
+Other arrays are:
+
 * 'int[] selectedAttributes` Contains the indices of the attributes used for the tree.
 
 * `int[] attInSortedIndices` Contains the indices of the attributes that are represented in `sortedIndices`.
+
+* `boolean[] inBag` Each position represents an instance and the boolean value tells us if that instance is InBag or OOB.
+
+* `double[] instWeights` Each position represents an instance and its value represents the weight it has.
 
 It also have some auxiliary arrays that are used multiple times by the tree. This helps to avoid the overhead in the creation and destruction of these arrays if they were created each time they are needed and then immediately destructed.
 These arrays are:
@@ -67,6 +73,8 @@ These arrays are:
 * `int[] whatGoesWhere` Each position represents an instance and the value in a position the branch where this instance will go. It is used in the `FastRandomTree.splitDataNew()` method.
 
 * `double[][] levelsClasses` Each row represents a value of a categorical attribute and a position of this row represents in which class an instance belongs. It is used in `FastRandomTree.distributionSequentialAtt()` method, for categorical attributes.
+
+As it is said at the beginning, the first DataCache object it's constructed using an Instances object. Then, the other DataCache objects are constructed using this first DataCache. However, each tree must call the method `DataCache.resample()` in order to select the inBag instances and the features and it also must call the method `DataCache.createInBagSortedIndicesNew() to create the `sortedIndices` matrix.
 
 # FastRandomTree
 
