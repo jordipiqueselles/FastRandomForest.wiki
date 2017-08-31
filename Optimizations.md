@@ -24,6 +24,10 @@
     In a numerical attribute, you only need to recalculate the gini score when two consecutive instances belong to different
     classes, because the maximum gain will never be between two instances of the same class.
 
+* **The function DataCache.resample() is called inside the run() of FastRandomTree**
+    
+    In the previous versions, this function was called inside the buildClassifier() function in a FastRFBagging object, so it was executed sequentially. Being called inside the run() method of FastRandomTree allows to execute it in parallel.
+
 # VERSION 0.99
 
 Multiple speed and memory optimizations, for more details, please refer to javadoc of the following: * in the class FastRandomTree, please see function buildTree(), and the new functions splitDataNew() and distributionSequentialAtt() * in the FastRfBagging, see function computeOOBError( DataCache data, ... ) and its helper class VotesCollectorDataCache, and also the buildClassifier() where the feature importances are computed
