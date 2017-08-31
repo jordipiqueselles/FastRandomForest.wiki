@@ -6,7 +6,7 @@ Here you will find the basic information about the FastRandomForest algorithm. T
 
 * [How does it work?](https://github.com/jordipiqueselles/FastRandomForest/wiki/How-does-it-work%3F)
 
-    An explanation about the main classes of the algorithm and how interact between them
+    An explanation about the main classes of the algorithm and how they interact between them.
 
 * [Optimizations](https://github.com/jordipiqueselles/FastRandomForest/wiki/Optimizations)
     
