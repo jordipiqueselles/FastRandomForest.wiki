@@ -2,7 +2,9 @@
 
 * **Preselection of features for each tree**
 
-    Each tree will have access only to a subset of attributes.
+    Each tree will have access only to a subset of attributes. At the beginning of the creation of a tree, only a certain number of features of the dataset are randomly selected in order to build that tree. This helps us to break correlation between trees, reduces the size of the `DataCache.sortedIndices[][]` matrix and brings us a forest where a feature doesn't appear in all the trees.
+
+    
 
 * **Avoiding the copy of the rows in DataCache.sortedIndices[][] that belong to categorical attributes**
 
@@ -24,7 +26,7 @@
     In a numerical attribute, you only need to recalculate the gini score when two consecutive instances belong to different
     classes, because the maximum gain will never be between two instances of the same class.
 
-* **The function DataCache.resample() is called inside the run() of FastRandomTree**
+* **The function DataCache.resample() is called inside the run() method of FastRandomTree**
     
     In the previous versions, this function was called inside the buildClassifier() function in a FastRFBagging object, so it was executed sequentially. Being called inside the run() method of FastRandomTree allows to execute it in parallel.
 
