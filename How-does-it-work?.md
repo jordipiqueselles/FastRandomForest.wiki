@@ -80,3 +80,5 @@ As it is said at the beginning, the first DataCache object it's constructed usin
 
 The calculations for this class start in the run() method. This method creates its own copy of the DataCache object (it only makes a deep copy of the fields that will be modified during the construction of the tree) and makes the first recursive call of the builTree() method.
 
+
+
