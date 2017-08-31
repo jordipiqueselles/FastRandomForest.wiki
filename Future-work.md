@@ -1,3 +1,5 @@
+* Tune the default values for **m_Kvalue** (number of features considered in a node) and m_numFeatTree (number of features considered in a tree).
+
 * Ability to support numerical class (regression tree)
 
 * Change the one vs all split used for categorical attributes to a "nomal" split, the one that have many sons as 
