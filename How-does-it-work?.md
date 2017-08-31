@@ -13,7 +13,7 @@ The valid options are:
 
 bla, bla, bla...
 
-When you call buildclassifier(), the values m_Kvalue (the number of features considered in each node) and m_FeatTree (the number of features considered for each tree) are set to the value passed using setOptions() or the default value if it isn't specified in setOptions(). The default value is _m_Kvalue = (int) log2(n_features) + 5_ and _m_FeatTree = (int) sqrt(n_features*2) + 60_. These default values were found using the artificial datasets. We tried to maintain the accuracy and improving the speedup as much as possible for all of the different combinations of number of instances and number of features.
+When you call buildclassifier(), the values m_Kvalue (the number of features considered in each node) and m_FeatTree (the number of features considered for each tree) are set to the value passed using setOptions() or the default value if it isn't specified in setOptions(). The default value is `m_Kvalue = (int) log2(n_features) + 5` and `m_FeatTree = (int) sqrt(n_features*2) + 60`. These default values were found using the artificial datasets. We tried to maintain the accuracy and improving the speedup as much as possible for all of the different combinations of number of instances and number of features.
 
 If the default number for m_FeatTree is greater than the total number of features, m_FeatTree is set to m_features and m_Kvalue is set to log2(n_features) + 1 (the same as the Weka implementation or the previous implementations of FRF).
 
@@ -31,4 +31,9 @@ After the construction of the tree it calculates the feature importance and the 
 
 # DataCache
 
+This class helps us to access the data from the dataset in a more efficient way. 
+
 # FastRandomTree
+
+The calculations for this class start in the run() method. This method creates its own copy of the DataCache object (it only makes a deep copy of the fields that will be modified during the construction of the tree) and makes the first recursive call of the builTree() method.
+
