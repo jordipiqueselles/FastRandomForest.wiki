@@ -1,5 +1,12 @@
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+The main conclusion of the results is that FRF_1.0 is faster than its predecessor (FRF_0.99) and RF Weka. The biggest speedup is achieved in datasets where there are lots of attributes. These datasets are also the ones that take more time to train. These are good news, because where we have a big improvement in execution time where we need it more.
+
+The only datasets where RF Weka is clearly faster than FRF_1.0 are:
+
+
+| Name                            | Time Weka / Time FRF_1.0 | 
+| ------------------------------- | ------------------------ | 
+| kdd_ipums_la_97-small.arff      | 0.45                     | 
+| kdd_ipums_la_98-small.arff      | 0.59                     |   
+| kdd_ipums_la_99-small.arff      | 0.80                     |    
+
+That's because these datasets contain only categorical attributes with lots of different values each attribute. This is the case when FRF_1.0 can be slower than RF Weka, because of the **one vs all split** that FRF_1.0 does with the categorical features. If in a future release the one vs all split is change with a normal split, FRF_1.0 will probably be faster than RF Weka in that type of datasets.
