@@ -1,4 +1,4 @@
-All the executions of the algorithms have been made in a computer with **Intel Core I7 4770S** processor, **16 GB** RAM, **JVM 1.8**, **Weka 3.8** and **Windows 10** (10.0) Enterprise Edition 64 bits OS.
+All the executions of the algorithms have been made in a computer with **Intel Core I7 4770S** processor, **16 GB** RAM, **JVM 1.8**, **Weka 3.8** and **Windows 10** (10.0) Enterprise Edition 64 bits OS. The **forest size** has been set to **500**. For each dataset for each algorithm, **5 runs of 10 fold cross-validation** have been executed.
 
 The speedup (time Weka / time FRF_1.0) in the real datasets is 1.6 for datasets with less than 1000 attributes and more than 4 for the datasets with more than 1000 attributes.
 
@@ -16,5 +16,6 @@ The only datasets where RF Weka is clearly faster than FRF_1.0 are:
 That's because these datasets contain only categorical attributes with lots of different values each attribute. This is the case when FRF_1.0 can be slower than RF Weka, because of the **one vs all split** that FRF_1.0 does with the categorical features. If in a future release the one vs all split is change with a normal split, FRF_1.0 will probably be faster than RF Weka in that type of datasets.
 
 Here is the link to the folder with the results in CSV format:
+
 
 [https://github.com/jordipiqueselles/FastRandomForest/tree/master/results](https://github.com/jordipiqueselles/FastRandomForest/tree/master/results)
