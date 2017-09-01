@@ -6,10 +6,10 @@
 
     
 
-* **Avoiding the copy of the rows in DataCache.sortedIndices[][] that belong to categorical attributes**
+* **Avoiding the copy of the rows in `DataCache.sortedIndices[][]` that belong to categorical attributes**
 
     We don't need to have each categorical attribute sorted by its value in order to evaluate an eventual split.
-    Now, we look at any row in sortedIndices[][] that is not null to know which instances belong to this node.
+    Now, we look at any row in `sortedIndices[][]` that is not null to know which instances belong to this node.
     Then we build a matrix with _nRows_ = _number different values of the attribute_ and _nColumns_ = _number of classes_
     and we fill it using the instances of the node.
 
