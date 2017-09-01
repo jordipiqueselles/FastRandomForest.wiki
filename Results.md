@@ -1,4 +1,8 @@
-The main conclusion of the results is that FRF_1.0 is faster than its predecessor (FRF_0.99) and RF Weka. The biggest speedup is achieved in datasets where there are lots of attributes. These datasets are also the ones that take more time to train. These are good news, because where we have a big improvement in execution time where we need it more.
+All the executions of the algorithms have been made in a computer with Intel Core I7 4770S processor, 16 GB RAM and Windows 10 (10.0) Enterprise Edition 64 bits OS.
+
+The speedup (time Weka / time FRF_1.0) in the real datasets is 1.6 for datasets with less than 1000 attributes and more than 4 for the datasets with more than 1000 attributes.
+
+The main conclusion of the results is that FRF_1.0 is faster than its predecessor (FRF_0.99) and RF Weka. The biggest speedup is achieved in datasets where there are lots of attributes. These datasets are also the ones that take more time to train. These are good news, because we have a big improvement in execution time where we need it more.
 
 The only datasets where RF Weka is clearly faster than FRF_1.0 are:
 
