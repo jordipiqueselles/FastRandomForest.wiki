@@ -1,4 +1,4 @@
-All the executions of the algorithms have been made in a computer with Intel Core I7 4770S processor, 16 GB RAM and Windows 10 (10.0) Enterprise Edition 64 bits OS.
+All the executions of the algorithms have been made in a computer with **Intel Core I7 4770S** processor, **16 GB** RAM, **JVM 1.8**, **Weka 3.8** and **Windows 10** (10.0) Enterprise Edition 64 bits OS.
 
 The speedup (time Weka / time FRF_1.0) in the real datasets is 1.6 for datasets with less than 1000 attributes and more than 4 for the datasets with more than 1000 attributes.
 
