@@ -14,3 +14,7 @@ The only datasets where RF Weka is clearly faster than FRF_1.0 are:
 | kdd_ipums_la_99-small.arff      | 0.80                     |    
 
 That's because these datasets contain only categorical attributes with lots of different values each attribute. This is the case when FRF_1.0 can be slower than RF Weka, because of the **one vs all split** that FRF_1.0 does with the categorical features. If in a future release the one vs all split is change with a normal split, FRF_1.0 will probably be faster than RF Weka in that type of datasets.
+
+Here is the link to the folder with the results in CSV format:
+
+[https://github.com/jordipiqueselles/FastRandomForest/tree/master/results](https://github.com/jordipiqueselles/FastRandomForest/tree/master/results)
