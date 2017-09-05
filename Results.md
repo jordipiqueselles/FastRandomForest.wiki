@@ -4,6 +4,17 @@ The speedup (time Weka / time FRF_1.0) in the real datasets is 1.6 for datasets 
 
 The main conclusion of the results is that FRF_1.0 is faster than its predecessor (FRF_0.99) and RF Weka. The biggest speedup is achieved in datasets where there are lots of attributes. These datasets are also the ones that take more time to train. These are good news, because we have a big improvement in execution time where we need it more.
 
+| Name                            | Time Weka (ms) | Time Weka / Time FRF_1.0 | 
+| ------------------------------- | -------------- | ------------------------ |
+| gisette_train.arff              | 113693.40      | 2.69                     |
+| nomao.arff	                  | 179149.40      | 1.70                     |
+| amazon-commerce-reviews.arff	  | 246351.40      | 9.08                     |
+| p53_mutants_train.arff	  | 307338.60      | 1.79                     |
+| skin-segmentation.arff	  | 460661.20      | 2.57                     |
+| dorothea_train.arff	          | 497085.80      | 5.35                     |
+
+
+
 The only datasets where RF Weka is clearly faster than FRF_1.0 are:
 
 
