@@ -1,6 +1,6 @@
 All the executions of the algorithms have been made in a computer with **Intel Core I7 4770S** processor, **16 GB** RAM, **JVM 1.8**, **Weka 3.8** and **Windows 10** (10.0) Enterprise Edition 64 bits OS. The **forest size** has been set to **500**. For each dataset for each algorithm, **5 runs of 10 fold cross-validation** have been executed.
 
-We've tested the algorithm in 45 datasets generated using the RDG1 Weka generator, 45 datasets generated using the Bayes Network Weka generator and 36 real datasets, most of them from the UCI repository. Almost all the datasets have a considerable number of instances or features (or both). That's because we wanted to know the which performance FRF_1.0 had on datasets that take a lot of time to build a model. We've based the main conclusions on the real datasets.
+We've tested the algorithm in 45 datasets generated using the RDG1 Weka generator, 45 datasets generated using the Bayes Network Weka generator and 36 real datasets, most of them from the UCI repository. Almost all the datasets have a considerable number of instances or features (or both). That's because we wanted to know which performance FRF_1.0 had on datasets that take a lot of time to build a model. We've based the main conclusions on the real datasets.
 
 The speedup (time Weka / time FRF_1.0) in the real datasets is 1.6 for datasets with less than 1000 attributes and more than 4 for the datasets with more than 1000 attributes.
 
