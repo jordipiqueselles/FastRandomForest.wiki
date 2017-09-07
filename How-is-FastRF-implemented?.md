@@ -1,4 +1,4 @@
-In this section we will explain the main classes that are involved in the training of a **Random Forest** and the interaction they have between them.
+In this section we will explain the main classes that are involved in the training of a **Random Forest** and the interaction between them.
 
 # FastRandomForest
 
