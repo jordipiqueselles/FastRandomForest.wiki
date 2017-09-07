@@ -1,4 +1,4 @@
-We tested on a machine with **Core I7 4770S, 16 GB RAM, JVM 1.8, Weka 3.8** running **Windows 10** (10.0 Enterprise Edition 64 bits). The forest size has been set to **500 trees**. For each dataset for each algorithm, **5 runs of 10 fold cross-validation** have been executed and averages reported.
+We tested on a machine with **Core i7 4770S, 16 GB RAM, JVM 1.8, Weka 3.8** running **Windows 10** (10.0 Enterprise Edition 64 bits). The forest size has been set to **500 trees**. For each dataset for each algorithm, **5 runs of 10 fold cross-validation** have been executed and averages reported.
 
 The algorithms were tested in 45 synthetic datasets generated using the RDG1 Weka generator, 45 synthetic datasets generated using the BayesNetwork Weka generator and 33 real datasets, most of them from the UCI repository. Almost all the datasets have either a considerable number of instances or features (or both), since we were interested in performance of FastRF 2.0 beta on datasets that take a lot of time to train a model. The main conclusions on the 33 real datasets.
 
