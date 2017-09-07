@@ -8,12 +8,12 @@ The benchmarks suggest that FRF_2.0 beta is faster than its predecessor (FRF_0.9
 
 | Name                            | Time Weka (ms) | Time Weka / Time FRF_2.0b | 
 | ------------------------------- | -------------- | ------------------------ |
-| gisette_train.arff              | 113693.40      | 2.39                     |
-| nomao.arff	                  | 179149.40      | 1.78                     |
-| amazon-commerce-reviews.arff	  | 246351.40      | 7.43                     |
-| p53_mutants_train.arff	  | 307338.60      | 1.60                     |
-| skin-segmentation.arff	  | 460661.20      | 2.38                     |
-| dorothea_train.arff	          | 497085.80      | 4.47                     |
+| gisette_train.arff              | 113693      | 2.39                     |
+| nomao.arff	                  | 179149      | 1.78                     |
+| amazon-commerce-reviews.arff	  | 246351      | 7.43                     |
+| p53_mutants_train.arff	  | 307339      | 1.60                     |
+| skin-segmentation.arff	  | 460661      | 2.38                     |
+| dorothea_train.arff	          | 497086      | 4.47                     |
 
 
 The three (of 33) datasets where Fast RF 2.0 beta doesn't improve speed over Weka RF are:
