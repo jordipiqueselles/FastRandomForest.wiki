@@ -29,7 +29,11 @@ The only datasets where FRF_1.0 doesn't win clearly RF Weka are:
 
 That's because these datasets contain categorical attributes with lots of different values each attribute. This is the case when FRF_1.0 is not faster than RF Weka, because of the **one vs all split** that FRF_1.0 does with the categorical features. If in a future release the one vs all split is changed with a normal split, FRF_1.0 will probably be clearly faster than RF Weka in that type of datasets.
 
+![SpeedUp](https://github.com/jordipiqueselles/FastRandomForest/blob/master/results/speedUp.png)
+
 The accuracy of FRF_1.0 compared to Weka is more or less the same. The small difference in accuracy that we can see could be noise. However, `amazon-commerce-reviews.arff` has a huge increase in accuracy (14.53 points) and `ohscal.wc.arff` has a noticeable decrease in accuracy (-5.26 points). It's not easy to explain why this two datasets have this strange behaviour. Despite this estrange fact, the mean accuracy of the two classifiers is almost the same. The difference is 0.24 points (FRF is slightly better). With this results, we can conclude that picking only a subset of features for each tree in the way that we do doesn't hurt the accuracy.
+
+![Difference in accuracy](https://github.com/jordipiqueselles/FastRandomForest/blob/master/results/difference%20in%20accuracy.png)
 
 Here is the link to the folder with the results in an Excel document:
 
