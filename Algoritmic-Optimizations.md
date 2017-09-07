@@ -1,4 +1,4 @@
-# VERSION 1.0 (10/09/2017)
+# VERSION 2.0 beta (08/09/2017)
 
 * **Preselection of features for each tree**
 
