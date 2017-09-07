@@ -8,4 +8,8 @@
 
 * Benchmark FastRF on many-core machines. Compare to other popular non-Java RF implementations.
 
+* Make FastRF into a Weka package, therefore easier to install into the Weka GUI.
+
+* Write a wrapper for R.
+
 * ... we'd be happy to hear your suggestions!
