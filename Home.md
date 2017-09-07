@@ -5,19 +5,19 @@ The current version, FastRF 2.0 beta, employs a particular algorithmic trick to 
 FastRF 2.0b was developed by [Jordi Piqué Sellés](https://www.linkedin.com/in/jordi-piqu%C3%A9-sell%C3%A9s-8b84baa5/) at the [Genome Data Science lab](https://www.irbbarcelona.org/en/research/genome-data-science) of the IRB Barcelona. The code is a much-improved version of [FastRF 0.99](https://code.google.com/archive/p/fast-random-forest/) (by Fran Supek), which is itself loosely based on the RF implementation in Weka 3.6.
 
 
-* [How is FastRF implemented?](https://github.com/jordipiqueselles/FastRandomForest/wiki/How-does-it-work%3F)
+* [How is FastRF implemented?](https://github.com/jordipiqueselles/FastRandomForest/wiki/How-is-FastRF-implemented%3F)
 
     An explanation about how the algorithm is organized into Java classes and how they interact. Also lists the options.
 
-* [Algorithmic Optimizations](https://github.com/jordipiqueselles/FastRandomForest/wiki/Optimizations)
+* [Algorithmic Optimizations](https://github.com/jordipiqueselles/FastRandomForest/wiki/Algoritmic-Optimizations)
     
     The list of optimizations and changes that have been added in each version of FastRandomForest up to FastRF 2.0 beta.
 
-* [FastRF accuracy and speed benchmarks](https://github.com/jordipiqueselles/FastRandomForest/wiki/Results)
+* [FastRF accuracy and speed benchmarks](https://github.com/jordipiqueselles/FastRandomForest/wiki/FastRF-accuracy-and-speed-benchmarks)
 
     A comparison of the accuracy of FastRF 2.0 beta versus FastRF 0.99 and versus Weka 3.8.1 Random Forest implementation.
 
-* [Important FastRF parameters ](https://github.com/jordipiqueselles/FastRandomForest/wiki/Parameters)
+* [Important FastRF parameters ](https://github.com/jordipiqueselles/FastRandomForest/wiki/Important-FastRF-Parameters)
 
     A discussion on the choice of the ‘number of attributes per leaf’ `m_Kvalue` and ‘per tree’ `m_numFeatTree`.
 
