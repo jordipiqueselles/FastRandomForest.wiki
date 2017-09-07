@@ -21,7 +21,7 @@ FastRF 2.0b was developed by [Jordi Piqué Sellés](https://www.linkedin.com/in/
 
     A discussion on the choice of the ‘number of attributes per leaf’ `m_Kvalue` and ‘per tree’ `m_numFeatTree`.
 
-* [Future work on FastRandomForest](https://github.com/jordipiqueselles/FastRandomForest/wiki/Future-work)
+* [Future work on FastRandomForest](https://github.com/jordipiqueselles/FastRandomForest/wiki/Future-work-on-FastRF)
 
     The changes and improvements that we are planning for a future version. We welcome user feedback!
 
