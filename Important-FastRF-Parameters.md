@@ -8,4 +8,4 @@ The **default values** that work well for such data were estimated as `m_KValue 
 
 In general, **a user should not need to change the values of  `m_Kvalue` and `m_numFeatTree` in most cases**, but they should be aware that the defaults will likely change in future FastRF versions.
 
-The `m_Kvalue` parameter can be manually specified via the “-K” option in the Weka `AbstractClassifier.setOptions()`, and the `m_numFeatTree` can be specified via the “-numFeatTree” option. Please see the [How is FastRF implemented wiki page](https://github.com/jordipiqueselles/FastRandomForest/wiki/How-does-it-work%3F) for a list of supported options. 
+The `m_Kvalue` parameter can be manually specified via the “-K” option in the Weka `AbstractClassifier.setOptions()`, and the `m_numFeatTree` can be specified via the “-numFeatTree” option. Please see the [How is FastRF implemented wiki page](https://github.com/GenomeDataScience/FastRandomForest/wiki/How-is-FastRF-implemented%3F) for a list of supported options. 
