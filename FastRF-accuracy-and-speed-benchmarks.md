@@ -2,6 +2,8 @@ We tested on a machine with **Core i7 4770S, 16 GB RAM, JVM 1.8, Weka 3.8** runn
 
 The algorithms were tested in 45 synthetic datasets generated using the RDG1 Weka generator, 45 synthetic datasets generated using the BayesNetwork Weka generator and 33 real datasets, most of them from the UCI repository. Almost all the datasets have either a considerable number of instances or features (or both), since we were interested in performance of FastRF 2.0 beta on datasets that take a lot of time to train a model. The main conclusions on the 33 real datasets.
 
+## Speed-up in execution time between FastRandomForest 2.0 beta and Weka RF 3.8
+
 The speedup (`Time Weka / Time FRF_2.0 beta`) in real datasets is 1.77-fold for datasets with less than 1000 attributes and 3.54-fold for the datasets with more than 1000 attributes.
 
 The benchmarks suggest that FRF_2.0 beta is faster than its predecessor (FRF_0.99) and the RF in Weka 3.8. The biggest speed-up is achieved in datasets where there are lots of attributes, which tend to be the datasets that also the ones that take more time to train. These are good news, because execution time is improved where we need it most.
@@ -26,8 +28,6 @@ The three (of 33) datasets where Fast RF 2.0 beta doesn't improve speed over Wek
 
 That is likely because these datasets contain multi-categorical attributes with lots of different values in each attribute. The **one vs all split** in FastRF 2.0 beta on categorical features is slower than the multifurcating split in Weka RF; this might be changed in FastRF in future release.
 
-
-## Speed-up in execution time between FastRandomForest 2.0 beta and Weka RF 3.8
 
 ![SpeedUp](https://github.com/jordipiqueselles/FastRandomForest/blob/master/results/speedUp.png)
 _y axis shows fold-difference in time elapsed._
