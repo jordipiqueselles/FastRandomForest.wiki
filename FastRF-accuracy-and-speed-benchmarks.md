@@ -41,6 +41,8 @@ The accuracy of FastRF compared to Weka is overall similar, with some difference
 
 ![Difference in accuracy](https://github.com/jordipiqueselles/FastRandomForest/blob/master/results/difference%20in%20accuracy.png)
 
+![AUC](https://github.com/GenomeDataScience/FastRandomForest/blob/master/results/auc.png)
+
 
 
 Here is the link to the folder with the results in an Excel document:
